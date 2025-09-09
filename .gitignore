@@ -1,0 +1,8 @@
+.venv/
+venv/
+ENV/
+env/
+*.env
+
+./dataset
+dataset/
